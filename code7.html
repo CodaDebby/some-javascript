@@ -1,0 +1,51 @@
+ <html>
+
+<head></head>
+<body>
+
+  
+<script>
+ console.log( "EXTERNAL EXAM LIST(WAEC):")
+    let objectArray=[
+        {
+            id:1,
+            name:"ADEYEMI TIWALADE OREOLUWA",
+            class:"JSS2D",
+        score:356
+        },
+        {
+            id:2,
+            name:"ODEWUSI BETHEL IYANUOLUWA",
+            class:"JSS1C",
+            score:382   
+         },
+        {
+            id:3,
+            name:"AKINOLA IFEOLUWA felix.",
+            class:"SS3D",
+            score:384
+        },
+        {
+            id:4,
+            name:"IFEJUBE AYOMIDE",
+            class:"SS3D",
+            score:368
+        }
+
+    ]
+      
+for(i=0; i <= objectArray.length; i++){
+    if(objectArray[i].score >= 383){
+        console.log("The winner goes to:" +''+  `${objectArray[i].name} ` +''+ " 1st Position " +''+ "Score: " +''+  `${objectArray[i].score}`)
+    }
+    else{
+        console.log(`${objectArray[i].name}` +' '+ "Falied"  +''+   " Score: " +''+  `${objectArray[i].score}`)   
+    }
+
+}
+
+</script>
+</body>
+
+
+ </html>
